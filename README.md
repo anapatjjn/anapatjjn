@@ -1,16 +1,58 @@
-## Hi there 👋
+# อนพัช จันทร์จำนงค์ (โอม)
 
-<!--
-**anapatjjn/anapatjjn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+นักศึกษาสาขาคอมพิวเตอร์ธุรกิจ มหาวิทยาลัยมหาสารคาม
+สนใจงาน **IT Support** และดูแลระบบเครือข่าย เป้าหมายระยะยาวคือสายความปลอดภัยไซเบอร์
 
-Here are some ideas to get you started:
+**กำลังหาที่ฝึกงาน** 5 เมษายน – 11 มิถุนายน 2570 ในกรุงเทพฯ และปริมณฑล
+ติดต่อ: anapat.jjn@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ผลงาน
+
+### MBS Smart Repair ระบบแจ้งซ่อมผ่าน LINE
+![หน้าจัดการงานแจ้งซ่อม](images/smart-repair.jpg)
+
+ผู้ใช้แจ้งซ่อมและติดตามสถานะได้ใน LINE เจ้าหน้าที่มอบหมายช่างและดูรายงานผ่านเว็บ
+
+- ทำเป็นทีม 2 คน ส่วนที่ผมทำมีบันทึกการเข้าสู่ระบบและหน้ารายงาน
+- Node.js, Express, MariaDB, LINE Messaging API
+
+### JATTOE เว็บจัดสเปกคอมและออกแบบโต๊ะคอม 3 มิติ
+![หน้าจัดสเปกคอม](images/jattoe-pc-builder.jpg)
+
+ตรวจว่าชิ้นส่วนเข้ากันได้ไหม เช่น ซ็อกเก็ตซีพียู ชนิดแรม ขนาดเคส และกำลังไฟ
+
+- ลองใช้: [jattoe.com](https://jattoe.com)
+- React, TypeScript, Three.js, GitHub Actions
+
+### MBS Admission ระบบรับสมัครนิสิต
+ระบบรับสมัครออนไลน์ที่ถูกนำไปใช้งานจริง มีหน้าสมัคร ตรวจสถานะ และหน้าจัดการใบสมัคร
+
+- ทำเป็นทีม 2 คน
+- PHP, MySQL
+
+### MSU Career Atlas หลักสูตรตรงกับตลาดงานแค่ไหน
+![หน้าภาพรวม Career Atlas](images/career-atlas.jpg)
+
+เทียบ 51 รายวิชากับ 28 ทักษะ และ 20 ตำแหน่งงาน
+
+- โค้ด: [msu-career-atlas](https://github.com/anapatjjn/msu-career-atlas)
+
+## กำลังพัฒนา
+
+### OrgXen AI ต้นแบบ Digital Twin ขององค์กร
+![ผังองค์กร 3 มิติเมื่องานหนึ่งล้มเหลว](images/orgxen-digital-twin.jpg)
+
+ดูได้ว่างานหนึ่งสะดุดแล้วกระทบส่วนไหนต่อ และเสนอแผนกู้คืนให้คนอนุมัติ
+
+- Python (FastAPI), React, Three.js, PostgreSQL
+
+## ทักษะ
+
+| ด้าน | สิ่งที่ใช้ |
+|---|---|
+| ช่วยเหลือผู้ใช้ | แก้ปัญหาคอมพิวเตอร์ โน้ตบุ๊ก ปรินเตอร์ ติดตั้งโปรแกรม Office 365 |
+| เครือข่าย | พื้นฐาน TCP/IP, DHCP, ตั้งค่า router |
+| ระบบ | Linux, SSH, Docker, Portainer |
+| เว็บและฐานข้อมูล | PHP, Node.js, JavaScript, MySQL, Git |
+
+ภาพหน้าจอทั้งหมดใช้ข้อมูลสมมติ ยกเว้น Career Atlas ที่ใช้ข้อมูลตลาดงานจริง ผลงานที่ไม่มีลิงก์โค้ดเป็น repo ส่วนตัว
