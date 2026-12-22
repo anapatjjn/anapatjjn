@@ -25,6 +25,8 @@
 - React, TypeScript, Three.js, GitHub Actions
 
 ### MBS Admission ระบบรับสมัครนิสิต
+![หน้าสมัครเรียนออนไลน์ของ MBS Admission](images/mbs-admission.jpg)
+
 ระบบรับสมัครออนไลน์ที่ถูกนำไปใช้งานจริง มีหน้าสมัคร ตรวจสถานะ และหน้าจัดการใบสมัคร
 
 - ทำเป็นทีม 2 คน
