@@ -1,10 +1,16 @@
 # อนพัช จันทร์จำนงค์ (โอม)
 
-นักศึกษาสาขาคอมพิวเตอร์ธุรกิจ มหาวิทยาลัยมหาสารคาม
+นักศึกษาสาขาคอมพิวเตอร์ธุรกิจ มหาวิทยาลัยมหาสารคาม นี่คือผลงานและโปรเจกต์ที่ผมทำ
+
 สนใจงาน **IT Support** และดูแลระบบเครือข่าย เป้าหมายระยะยาวคือสายความปลอดภัยไซเบอร์
 
 **กำลังหาที่ฝึกงาน** 5 เมษายน – 11 มิถุนายน 2570 ในกรุงเทพฯ และปริมณฑล
-ติดต่อ: anapat.jjn@gmail.com
+
+## ติดต่อ
+
+<img src="images/icon-email.svg" width="24" height="24" align="center" alt="อีเมล"> [anapat.jjn@gmail.com](mailto:anapat.jjn@gmail.com)
+
+<img src="images/icon-line.svg" width="24" height="24" align="center" alt="LINE"> [iohm22](https://line.me/ti/p/~iohm22)
 
 ## ผลงาน
 
