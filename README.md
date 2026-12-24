@@ -1,9 +1,19 @@
-# อนพัช จันทร์จำนงค์ (โอม)
+# อนพัช จันทร์จำนงค์
+
+**Anapat Junjumnong (Ohm)** · Business Computer, Mahasarakham University
 
 นักศึกษาสาขาคอมพิวเตอร์ธุรกิจ มหาวิทยาลัยมหาสารคาม\
-หน้านี้รวบรวมโปรเจกต์ด้านระบบไอที เว็บแอปพลิเคชัน และข้อมูล
+พัฒนาระบบไอที เว็บแอปพลิเคชัน และแดชบอร์ดข้อมูล
 
-<img src="images/icon-email.svg" width="20" height="20" align="center" alt="อีเมล"> [anapat.jjn@gmail.com](mailto:anapat.jjn@gmail.com)
+<img src="images/icon-email.svg" width="20" height="20" align="center" alt="อีเมล"> [anapat.jjn@gmail.com](mailto:anapat.jjn@gmail.com) · [English version](README.en.md)
+
+| โปรเจกต์ | ประเภท | เทคโนโลยีหลัก |
+|---|---|---|
+| [MBS Smart Repair](#mbs-smart-repair) | ระบบแจ้งซ่อมผ่าน LINE | Node.js, MariaDB, LINE API |
+| [MBS Admission](#mbs-admission) | ระบบรับสมัครนิสิตออนไลน์ | PHP, MySQL |
+| [OrgXen AI](#orgxen-ai) | Digital Twin ขององค์กร | Python, React, PostgreSQL |
+| [JATTOE](#jattoe) | เว็บจัดสเปกคอมพิวเตอร์ | React, TypeScript, PHP |
+| [MSU Career Atlas](#msu-career-atlas) | แดชบอร์ดข้อมูลหลักสูตร | HTML, CSS, JavaScript |
 
 ---
 
@@ -75,7 +85,8 @@
 - เปรียบเทียบ 51 รายวิชา กับ 28 ทักษะ และ 20 ตำแหน่งงาน
 - ใช้ข้อมูลจากหลักสูตร O*NET, JobsDB และ JobThai
 
-**ซอร์สโค้ด:** [msu-career-atlas](https://github.com/anapatjjn/msu-career-atlas)
+**ซอร์สโค้ด:** [msu-career-atlas](https://github.com/anapatjjn/msu-career-atlas)\
+**เทคโนโลยี:** `HTML` `CSS` `JavaScript`
 
 ---
 
