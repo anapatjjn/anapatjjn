@@ -6,8 +6,6 @@
 
 <img src="images/icon-email.svg" width="24" height="24" align="center" alt="อีเมล"> [anapat.jjn@gmail.com](mailto:anapat.jjn@gmail.com)
 
-<img src="images/icon-line.svg" width="24" height="24" align="center" alt="LINE"> [iohm22](https://line.me/ti/p/~iohm22)
-
 ## MBS Smart Repair ระบบแจ้งซ่อมผ่าน LINE
 ![หน้าจัดการงานแจ้งซ่อม](images/smart-repair.jpg)
 
