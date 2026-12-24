@@ -8,45 +8,50 @@
 
 ## ผลงาน
 
+ผมทำเองทั้งหน้าเว็บ หลังบ้าน และฐานข้อมูล แต่ละงานบอกไว้ว่าทำส่วนไหน
+
 ### MBS Smart Repair ระบบแจ้งซ่อมผ่าน LINE
 ![หน้าจัดการงานแจ้งซ่อม](images/smart-repair.jpg)
 
 ผู้ใช้แจ้งซ่อมและติดตามสถานะได้ใน LINE เจ้าหน้าที่มอบหมายช่างและดูรายงานผ่านเว็บ
 
-- ทำเป็นทีม 2 คน ส่วนที่ผมทำมีบันทึกการเข้าสู่ระบบและหน้ารายงาน
+- ทำเป็นทีม 2 คน ผมทำทั้งหน้าเว็บ หลังบ้าน และฐานข้อมูล เช่น บันทึกการเข้าสู่ระบบและหน้ารายงาน
 - Node.js, Express, MariaDB, LINE Messaging API
-
-### JATTOE เว็บจัดสเปกคอมและออกแบบโต๊ะคอม 3 มิติ
-![หน้าจัดสเปกคอม](images/jattoe-pc-builder.jpg)
-
-ตรวจว่าชิ้นส่วนเข้ากันได้ไหม เช่น ซ็อกเก็ตซีพียู ชนิดแรม ขนาดเคส และกำลังไฟ
-
-- ลองใช้: [jattoe.com](https://jattoe.com)
-- React, TypeScript, Three.js, GitHub Actions
 
 ### MBS Admission ระบบรับสมัครนิสิต
 ![หน้าสมัครเรียนออนไลน์ของ MBS Admission](images/mbs-admission.jpg)
 
 ระบบรับสมัครออนไลน์ที่ถูกนำไปใช้งานจริง มีหน้าสมัคร ตรวจสถานะ และหน้าจัดการใบสมัคร
 
-- ทำเป็นทีม 2 คน
+- ทำเป็นทีม 2 คน ผมทำทั้งหน้าเว็บ หลังบ้าน และฐานข้อมูล
 - PHP, MySQL
 
-### MSU Career Atlas หลักสูตรตรงกับตลาดงานแค่ไหน
-![หน้าภาพรวม Career Atlas](images/career-atlas.jpg)
-
-เทียบ 51 รายวิชากับ 28 ทักษะ และ 20 ตำแหน่งงาน
-
-- โค้ด: [msu-career-atlas](https://github.com/anapatjjn/msu-career-atlas)
-
-## กำลังพัฒนา
-
-### OrgXen AI ต้นแบบ Digital Twin ขององค์กร
+### OrgXen AI ต้นแบบ Digital Twin ขององค์กร (กำลังพัฒนา)
 ![ผังองค์กร 3 มิติเมื่องานหนึ่งล้มเหลว](images/orgxen-digital-twin.jpg)
 
 ดูได้ว่างานหนึ่งสะดุดแล้วกระทบส่วนไหนต่อ และเสนอแผนกู้คืนให้คนอนุมัติ
 
-- Python (FastAPI), React, Three.js, PostgreSQL
+- **หน้าเว็บ:** ผังองค์กร 3 มิติ และหน้าลองจำลองเหตุการณ์
+- **หลังบ้าน:** API, ตัวคำนวณผลกระทบและคอขวด, ผู้ช่วย AI ที่ใช้โมเดลในเครื่อง
+- **ฐานข้อมูล:** PostgreSQL
+- Python (FastAPI), React, TypeScript, Three.js, PostgreSQL, Docker
+
+### JATTOE เว็บจัดสเปกคอมและออกแบบโต๊ะคอม 3 มิติ
+![หน้าจัดสเปกคอม](images/jattoe-pc-builder.jpg)
+
+ตรวจว่าชิ้นส่วนเข้ากันได้ไหม เช่น ซ็อกเก็ตซีพียู ชนิดแรม ขนาดเคส และกำลังไฟ แล้วลองวางเครื่องในห้อง 3 มิติ
+
+- **หน้าเว็บ:** ออกแบบห้อง จัดสเปก วางแผนงบ และหน้าผู้ดูแล ข้อมูลเก็บในเบราว์เซอร์ของผู้ใช้
+- **หลังบ้าน:** สถิติผู้เข้าชมด้วย PHP และนำขึ้นโดเมนจริงอัตโนมัติด้วย GitHub Actions
+- ลองใช้: [jattoe.com](https://jattoe.com)
+- React, TypeScript, Three.js, PHP, GitHub Actions
+
+### MSU Career Atlas หลักสูตรตรงกับตลาดงานแค่ไหน
+![หน้าภาพรวม Career Atlas](images/career-atlas.jpg)
+
+เทียบ 51 รายวิชากับ 28 ทักษะ และ 20 ตำแหน่งงาน จากข้อมูลหลักสูตร O*NET, JobsDB และ JobThai
+
+- โค้ด: [msu-career-atlas](https://github.com/anapatjjn/msu-career-atlas)
 
 ## ทักษะ
 
@@ -54,7 +59,10 @@
 |---|---|
 | ช่วยเหลือผู้ใช้ | แก้ปัญหาคอมพิวเตอร์ โน้ตบุ๊ก ปรินเตอร์ ติดตั้งโปรแกรม Office 365 |
 | เครือข่าย | พื้นฐาน TCP/IP, DHCP, ตั้งค่า router |
-| ระบบ | Linux, SSH, Docker, Portainer |
-| เว็บและฐานข้อมูล | PHP, Node.js, JavaScript, MySQL, Git |
+| ระบบ | Windows, PowerShell, Linux, SSH, Docker, Portainer |
+| หน้าเว็บ | HTML, CSS, JavaScript, TypeScript, React, Three.js |
+| หลังบ้าน | Node.js (Express), PHP, Python (FastAPI), LINE Messaging API |
+| ฐานข้อมูล | MySQL/MariaDB, PostgreSQL |
+| เครื่องมือ | Git, GitHub Actions |
 
 ภาพหน้าจอทั้งหมดใช้ข้อมูลสมมติ ยกเว้น Career Atlas ที่ใช้ข้อมูลตลาดงานจริง ผลงานที่ไม่มีลิงก์โค้ดเป็น repo ส่วนตัว
