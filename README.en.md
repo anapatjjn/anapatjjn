@@ -10,6 +10,7 @@ Building IT systems, web applications and data dashboards
 | [MBS Smart Repair](#mbs-smart-repair) | Repair requests through LINE | Node.js, MariaDB, LINE API |
 | [MBS Admission](#mbs-admission) | Online student admission | PHP, MySQL |
 | [AI Agent Security Gateway](#ai-agent-security-gateway) | Security for AI agents | Python, FastAPI, PostgreSQL |
+| [SatiSOC](#satisoc) | Attack detection with AI-assisted investigation | Python, FastAPI, PostgreSQL |
 | [OrgXen AI](#orgxen-ai) | Organizational digital twin | Python, React, PostgreSQL |
 | [JATTOE](#jattoe) | PC builder website | React, TypeScript, PHP |
 | [MSU Career Atlas](#msu-career-atlas) | Curriculum data dashboard | HTML, CSS, JavaScript |
@@ -59,6 +60,23 @@ Building IT systems, web applications and data dashboards
 
 **Status:** Prototype, tested with sample data\
 **Technologies:** `Python` `FastAPI` `PostgreSQL` `JavaScript` `Docker` `Ollama`
+
+---
+
+## SatiSOC
+
+**Security operations center (SOC) in a lab.** Detects attacks in Linux logs, lets AI help investigate, and blocks the attacker only after a person approves.
+
+![Incident page showing a port scan and password guessing](images/satisoc.png)
+
+- Collects Linux logs and detects attacks with 8 rules that keep working when the AI is down
+- Uses an AI model running locally to summarize events and propose a response, citing evidence from real logs
+- Has user roles, an approval step and an audit log that shows if it was changed
+- Found 399 of 400 attacks in self-generated test data, but still misses slow password guessing in the lab
+
+**Role:** Set the scope and safety rules, tried the system and approved each phase, using Claude Code to help write the code\
+**Status:** Degree project, a prototype that runs in a lab\
+**Technologies:** `Python` `FastAPI` `PostgreSQL` `LangGraph` `Ollama` `Docker` `nftables`
 
 ---
 
