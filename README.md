@@ -3,7 +3,7 @@
 **Anapat Junjumnong (Ohm)** · Business Computer, Mahasarakham University
 
 นักศึกษาสาขาคอมพิวเตอร์ธุรกิจ มหาวิทยาลัยมหาสารคาม\
-พัฒนาระบบไอที เว็บแอปพลิเคชัน และแดชบอร์ดข้อมูล
+พัฒนาระบบความปลอดภัย ระบบงานไอที และเว็บแอปพลิเคชัน
 
 <img src="images/icon-email.svg" width="20" height="20" align="center" alt="อีเมล"> [anapat.jjn@gmail.com](mailto:anapat.jjn@gmail.com) · [English version](README.en.md)
 

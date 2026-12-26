@@ -1,7 +1,7 @@
 # Anapat Junjumnong (Ohm)
 
 Business Computer student at Mahasarakham University, Thailand\
-Building IT systems, web applications and data dashboards
+Building security systems, IT systems and web applications
 
 <img src="images/icon-email.svg" width="20" height="20" align="center" alt="Email"> [anapat.jjn@gmail.com](mailto:anapat.jjn@gmail.com) · [ภาษาไทย](README.md)
 
