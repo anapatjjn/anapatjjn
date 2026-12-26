@@ -116,7 +116,6 @@ Building IT systems, web applications and data dashboards
 - Uses data from the curriculum, O*NET, JobsDB and JobThai
 
 **Website:** [anapatjjn.github.io/msu-career-atlas](https://anapatjjn.github.io/msu-career-atlas/)\
-**Source code:** [msu-career-atlas](https://github.com/anapatjjn/msu-career-atlas)\
 **Technologies:** `HTML` `CSS` `JavaScript`
 
 ---
