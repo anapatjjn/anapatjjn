@@ -74,7 +74,7 @@ Building IT systems, web applications and data dashboards
 - Has user roles, an approval step and an audit log that shows if it was changed
 - Found 399 of 400 attacks in self-generated test data, but still misses slow password guessing in the lab
 
-**Role:** Set the scope and safety rules, tried the system and approved each phase, using Claude Code to help write the code\
+**Role:** Set the scope and safety rules, tried the system and approved each phase\
 **Status:** Degree project, a prototype that runs in a lab\
 **Technologies:** `Python` `FastAPI` `PostgreSQL` `LangGraph` `Ollama` `Docker` `nftables`
 
