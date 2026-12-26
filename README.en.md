@@ -51,12 +51,13 @@ Building IT systems, web applications and data dashboards
 
 ![Approval page when the agent asks to send customer details outside the company](images/agent-gateway.png)
 
-- Checks the rights and policy of every request, then allows it, refuses it or asks a person to approve
+- Designed a gateway that checks the identity, rights and policy of every request, then allows it, refuses it or asks a person to approve
+- Built an approval page showing what the agent wants to send, to whom, and whether it has read confidential data or text from outsiders
+- Separated the networks so the agent can reach its tools only through the gateway
 - Hides secrets that match known patterns and keeps an audit log that shows if it was changed
 - In 29 attack tests, 20 took effect without the gateway and none with it when the approver decided correctly
 
 **Status:** Prototype, tested with sample data\
-**Source code:** [ai-agent-security-gateway](https://github.com/anapatjjn/ai-agent-security-gateway)\
 **Technologies:** `Python` `FastAPI` `PostgreSQL` `JavaScript` `Docker` `Ollama`
 
 ---
