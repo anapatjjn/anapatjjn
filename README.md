@@ -11,6 +11,7 @@
 |---|---|---|
 | [MBS Smart Repair](#mbs-smart-repair) | ระบบแจ้งซ่อมผ่าน LINE | Node.js, MariaDB, LINE API |
 | [MBS Admission](#mbs-admission) | ระบบรับสมัครนิสิตออนไลน์ | PHP, MySQL |
+| [AI Agent Security Gateway](#ai-agent-security-gateway) | ระบบความปลอดภัยสำหรับ AI Agent | Python, FastAPI, PostgreSQL |
 | [OrgXen AI](#orgxen-ai) | Digital Twin ขององค์กร | Python, React, PostgreSQL |
 | [JATTOE](#jattoe) | เว็บจัดสเปกคอมพิวเตอร์ | React, TypeScript, PHP |
 | [MSU Career Atlas](#msu-career-atlas) | แดชบอร์ดข้อมูลหลักสูตร | HTML, CSS, JavaScript |
@@ -43,6 +44,22 @@
 
 **สถานะ:** ใช้งานจริง\
 **เทคโนโลยี:** `PHP` `MySQL`
+
+---
+
+## AI Agent Security Gateway
+
+**ด่านตรวจระหว่าง AI Agent กับเครื่องมือที่มันใช้** ลดความเสียหายเมื่อ AI ถูกหลอกด้วยคำสั่งที่ซ่อนอยู่ในเอกสาร
+
+![หน้าอนุมัติเมื่อ AI ขอส่งข้อมูลลูกค้าออกนอกองค์กร](images/agent-gateway.png)
+
+- ตรวจสิทธิ์และ policy ของทุกคำขอ แล้วอนุญาต ปฏิเสธ หรือให้คนอนุมัติ
+- ปิดบังข้อมูลลับตามรูปแบบที่รู้จัก และเก็บ audit log ที่ตรวจได้ว่าถูกแก้หรือไม่
+- ทดสอบโจมตี 29 กรณี เกิดผล 20 กรณีเมื่อไม่มีระบบ และ 0 กรณีเมื่อมีระบบและผู้อนุมัติตัดสินถูก
+
+**สถานะ:** ต้นแบบ ทดสอบด้วยข้อมูลสมมติ\
+**ซอร์สโค้ด:** [ai-agent-security-gateway](https://github.com/anapatjjn/ai-agent-security-gateway)\
+**เทคโนโลยี:** `Python` `FastAPI` `PostgreSQL` `JavaScript` `Docker` `Ollama`
 
 ---
 

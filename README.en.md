@@ -9,6 +9,7 @@ Building IT systems, web applications and data dashboards
 |---|---|---|
 | [MBS Smart Repair](#mbs-smart-repair) | Repair requests through LINE | Node.js, MariaDB, LINE API |
 | [MBS Admission](#mbs-admission) | Online student admission | PHP, MySQL |
+| [AI Agent Security Gateway](#ai-agent-security-gateway) | Security for AI agents | Python, FastAPI, PostgreSQL |
 | [OrgXen AI](#orgxen-ai) | Organizational digital twin | Python, React, PostgreSQL |
 | [JATTOE](#jattoe) | PC builder website | React, TypeScript, PHP |
 | [MSU Career Atlas](#msu-career-atlas) | Curriculum data dashboard | HTML, CSS, JavaScript |
@@ -41,6 +42,22 @@ Building IT systems, web applications and data dashboards
 
 **Status:** In use\
 **Technologies:** `PHP` `MySQL`
+
+---
+
+## AI Agent Security Gateway
+
+**Checkpoint between an AI agent and the tools it uses.** Limits the damage when hidden instructions in a document trick the agent.
+
+![Approval page when the agent asks to send customer details outside the company](images/agent-gateway.png)
+
+- Checks the rights and policy of every request, then allows it, refuses it or asks a person to approve
+- Hides secrets that match known patterns and keeps an audit log that shows if it was changed
+- In 29 attack tests, 20 took effect without the gateway and none with it when the approver decided correctly
+
+**Status:** Prototype, tested with sample data\
+**Source code:** [ai-agent-security-gateway](https://github.com/anapatjjn/ai-agent-security-gateway)\
+**Technologies:** `Python` `FastAPI` `PostgreSQL` `JavaScript` `Docker` `Ollama`
 
 ---
 
