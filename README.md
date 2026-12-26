@@ -134,4 +134,4 @@
 | Database | MySQL, MariaDB, PostgreSQL |
 | Tools | Git, GitHub Actions |
 
-<sub>ภาพหน้าจอใช้ข้อมูลสมมติ ยกเว้น MSU Career Atlas ที่ใช้ข้อมูลตลาดงานจริง โปรเจกต์ที่ไม่มีลิงก์ซอร์สโค้ดเป็น repository ส่วนตัว</sub>
+<sub>ภาพหน้าจอใช้ข้อมูลสมมติ ยกเว้น MSU Career Atlas ที่ใช้ข้อมูลตลาดงานจริง</sub>

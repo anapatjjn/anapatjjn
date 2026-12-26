@@ -132,4 +132,4 @@ Building IT systems, web applications and data dashboards
 | Database | MySQL, MariaDB, PostgreSQL |
 | Tools | Git, GitHub Actions |
 
-<sub>Screenshots use sample data, except MSU Career Atlas, which uses real job market data. Projects without a source code link are in private repositories.</sub>
+<sub>Screenshots use sample data, except MSU Career Atlas, which uses real job market data.</sub>
