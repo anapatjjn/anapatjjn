@@ -97,11 +97,12 @@
 
 **แดชบอร์ดเปรียบเทียบหลักสูตรกับตลาดงาน** แสดงให้เห็นว่ารายวิชาในหลักสูตรสอดคล้องกับทักษะที่ตลาดงานต้องการเพียงใด
 
-![หน้าภาพรวม Career Atlas](images/career-atlas.jpg)
+[![หน้าภาพรวม Career Atlas](images/career-atlas.jpg)](https://anapatjjn.github.io/msu-career-atlas/)
 
 - เปรียบเทียบ 51 รายวิชา กับ 28 ทักษะ และ 20 ตำแหน่งงาน
 - ใช้ข้อมูลจากหลักสูตร O*NET, JobsDB และ JobThai
 
+**เว็บไซต์:** [anapatjjn.github.io/msu-career-atlas](https://anapatjjn.github.io/msu-career-atlas/)\
 **ซอร์สโค้ด:** [msu-career-atlas](https://github.com/anapatjjn/msu-career-atlas)\
 **เทคโนโลยี:** `HTML` `CSS` `JavaScript`
 

@@ -95,11 +95,12 @@ Building IT systems, web applications and data dashboards
 
 **Dashboard comparing a curriculum with the job market.** Shows how well university courses match the skills employers ask for.
 
-![Overview page of Career Atlas](images/career-atlas.jpg)
+[![Overview page of Career Atlas](images/career-atlas.jpg)](https://anapatjjn.github.io/msu-career-atlas/)
 
 - Compares 51 courses with 28 skills and 20 job roles
 - Uses data from the curriculum, O*NET, JobsDB and JobThai
 
+**Website:** [anapatjjn.github.io/msu-career-atlas](https://anapatjjn.github.io/msu-career-atlas/)\
 **Source code:** [msu-career-atlas](https://github.com/anapatjjn/msu-career-atlas)\
 **Technologies:** `HTML` `CSS` `JavaScript`
 
