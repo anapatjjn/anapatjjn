@@ -41,7 +41,6 @@ Building IT systems, web applications and data dashboards
 - Check application status
 - Manage applications on the staff pages
 
-**Status:** In use\
 **Technologies:** `PHP` `MySQL`
 
 ---
@@ -58,7 +57,6 @@ Building IT systems, web applications and data dashboards
 - Hides secrets that match known patterns and keeps an audit log that shows if it was changed
 - In 29 attack tests, 20 took effect without the gateway and none with it when the approver decided correctly
 
-**Status:** Prototype, tested with sample data\
 **Technologies:** `Python` `FastAPI` `PostgreSQL` `JavaScript` `Docker` `Ollama`
 
 ---
@@ -75,7 +73,6 @@ Building IT systems, web applications and data dashboards
 - Found 399 of 400 attacks in self-generated test data, but still misses slow password guessing in the lab
 
 **Role:** Set the scope and safety rules, tried the system and approved each phase\
-**Status:** Degree project, a prototype that runs in a lab\
 **Technologies:** `Python` `FastAPI` `PostgreSQL` `LangGraph` `Ollama` `Docker` `nftables`
 
 ---
@@ -90,7 +87,6 @@ Building IT systems, web applications and data dashboards
 - Simulates incidents, calculates impact and finds bottlenecks
 - Uses an AI assistant running locally to propose recovery plans for a person to approve
 
-**Status:** In development\
 **Technologies:** `Python` `FastAPI` `React` `TypeScript` `Three.js` `PostgreSQL` `Docker`
 
 ---
