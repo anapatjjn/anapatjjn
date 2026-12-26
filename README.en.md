@@ -7,13 +7,45 @@ Building security systems, IT systems and web applications
 
 | Project | Type | Main technologies |
 |---|---|---|
+| [SatiSOC](#satisoc) | Attack detection with AI-assisted investigation | Python, FastAPI, PostgreSQL |
+| [AI Agent Security Gateway](#ai-agent-security-gateway) | Security for AI agents | Python, FastAPI, PostgreSQL |
 | [MBS Smart Repair](#mbs-smart-repair) | Repair requests through LINE | Node.js, MariaDB, LINE API |
 | [MBS Admission](#mbs-admission) | Online student admission | PHP, MySQL |
-| [AI Agent Security Gateway](#ai-agent-security-gateway) | Security for AI agents | Python, FastAPI, PostgreSQL |
-| [SatiSOC](#satisoc) | Attack detection with AI-assisted investigation | Python, FastAPI, PostgreSQL |
 | [OrgXen AI](#orgxen-ai) | Organizational digital twin | Python, React, PostgreSQL |
 | [JATTOE](#jattoe) | PC builder website | React, TypeScript, PHP |
 | [MSU Career Atlas](#msu-career-atlas) | Curriculum data dashboard | HTML, CSS, JavaScript |
+
+---
+
+## SatiSOC
+
+**Security operations center (SOC) in a lab.** Detects attacks in Linux logs, lets AI help investigate, and blocks the attacker only after a person approves.
+
+![Incident page showing a port scan and password guessing](images/satisoc.png)
+
+- Collects Linux logs and detects attacks with 8 rules that keep working when the AI is down
+- Uses an AI model running locally to summarize events and propose a response, citing evidence from real logs
+- Has user roles, an approval step and an audit log that shows if it was changed
+- Found 399 of 400 attacks in self-generated test data, but still misses slow password guessing in the lab
+
+**Role:** Set the scope and safety rules, tried the system and approved each phase\
+**Technologies:** `Python` `FastAPI` `PostgreSQL` `LangGraph` `Ollama` `Docker` `nftables`
+
+---
+
+## AI Agent Security Gateway
+
+**Checkpoint between an AI agent and the tools it uses.** Limits the damage when hidden instructions in a document trick the agent.
+
+![Approval page when the agent asks to send customer details outside the company](images/agent-gateway.png)
+
+- Designed a gateway that checks the identity, rights and policy of every request, then allows it, refuses it or asks a person to approve
+- Built an approval page showing what the agent wants to send, to whom, and whether it has read confidential data or text from outsiders
+- Separated the networks so the agent can reach its tools only through the gateway
+- Hides secrets that match known patterns and keeps an audit log that shows if it was changed
+- In 29 attack tests, 20 took effect without the gateway and none with it when the approver decided correctly
+
+**Technologies:** `Python` `FastAPI` `PostgreSQL` `JavaScript` `Docker` `Ollama`
 
 ---
 
@@ -42,38 +74,6 @@ Building security systems, IT systems and web applications
 - Manage applications on the staff pages
 
 **Technologies:** `PHP` `MySQL`
-
----
-
-## AI Agent Security Gateway
-
-**Checkpoint between an AI agent and the tools it uses.** Limits the damage when hidden instructions in a document trick the agent.
-
-![Approval page when the agent asks to send customer details outside the company](images/agent-gateway.png)
-
-- Designed a gateway that checks the identity, rights and policy of every request, then allows it, refuses it or asks a person to approve
-- Built an approval page showing what the agent wants to send, to whom, and whether it has read confidential data or text from outsiders
-- Separated the networks so the agent can reach its tools only through the gateway
-- Hides secrets that match known patterns and keeps an audit log that shows if it was changed
-- In 29 attack tests, 20 took effect without the gateway and none with it when the approver decided correctly
-
-**Technologies:** `Python` `FastAPI` `PostgreSQL` `JavaScript` `Docker` `Ollama`
-
----
-
-## SatiSOC
-
-**Security operations center (SOC) in a lab.** Detects attacks in Linux logs, lets AI help investigate, and blocks the attacker only after a person approves.
-
-![Incident page showing a port scan and password guessing](images/satisoc.png)
-
-- Collects Linux logs and detects attacks with 8 rules that keep working when the AI is down
-- Uses an AI model running locally to summarize events and propose a response, citing evidence from real logs
-- Has user roles, an approval step and an audit log that shows if it was changed
-- Found 399 of 400 attacks in self-generated test data, but still misses slow password guessing in the lab
-
-**Role:** Set the scope and safety rules, tried the system and approved each phase\
-**Technologies:** `Python` `FastAPI` `PostgreSQL` `LangGraph` `Ollama` `Docker` `nftables`
 
 ---
 
